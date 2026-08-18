@@ -1,0 +1,5 @@
+com\example\rmi\RMIClient.class
+com\example\rmi\TemperatureConverter.class
+com\example\rmi\RMIServer.class
+com\mycompany\rmitemperatureconverter\RMITemperatureConverter.class
+com\example\rmi\TemperatureConverterImpl.class

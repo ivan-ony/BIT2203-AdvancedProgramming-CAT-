@@ -1,0 +1,7 @@
+com\mycompany\shoppingcart\BookController.class
+com\mycompany\shoppingcart\BookDAO.class
+com\mycompany\shoppingcart\JakartaRestConfiguration.class
+com\mycompany\shoppingcart\resources\JakartaEE11Resource.class
+com\mycompany\shoppingcart\ShoppingCartServlet.class
+com\mycompany\shoppingcart\Book.class
+LifecycleDemoServlet.class
